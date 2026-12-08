@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi, I'm Phạm Anh Tuấn
 
-<!--
-**phamanhtuan-coder/phamanhtuan-coder** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer in Ho Chi Minh City. I build Flutter applications and backend APIs with NestJS and Go, and I run [TekPulse Labs](https://github.com/TechPulseLabs).
 
-Here are some ideas to get you started:
+## What I work on
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Mobile:** Flutter, REST API integration, and real-time app behavior when connectivity changes.
+- **Backend:** REST APIs with NestJS and Go, with PostgreSQL and Prisma on TypeScript projects.
+- **Web:** React and Next.js interfaces for internal tools and business workflows.
+
+Much of my day-to-day work is in private organization repositories. The public projects below are separate examples I can share.
+
+## Selected public work
+
+- [Flutter Portfolio](https://github.com/phamanhtuan-coder/dart_my_portfolio): a responsive personal site with distinct mobile and desktop layouts.
+
+[LinkedIn](https://www.linkedin.com/in/iamphamanhtuan) · [TekPulse Labs](https://github.com/TechPulseLabs)
