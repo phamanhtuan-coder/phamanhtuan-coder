@@ -12,6 +12,7 @@ Much of my day-to-day work is in private organization repositories. The public p
 
 ## Selected public work
 
+- [Flutter Realtime Lab](https://github.com/phamanhtuan-coder/flutter-realtime-lab): a simulated connection-recovery demo with deterministic tests for retry and foreground refresh.
 - [Flutter Portfolio](https://github.com/phamanhtuan-coder/dart_my_portfolio): a responsive personal site with distinct mobile and desktop layouts.
 
 [LinkedIn](https://www.linkedin.com/in/iamphamanhtuan) · [TekPulse Labs](https://github.com/TechPulseLabs)
